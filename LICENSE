@@ -1,5 +1,4 @@
-"""
-LICENSE - MIT License
+MIT License
 
 Copyright (c) 2024 LLM Engineering Team
 
@@ -20,28 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This project uses the following open-source projects:
-
-1. PyTorch (BSD 3-Clause License)
-   https://github.com/pytorch/pytorch
-
-2. Hugging Face Transformers (Apache 2.0 License)
-   https://github.com/huggingface/transformers
-
-3. PEFT - Parameter-Efficient Fine-Tuning (Apache 2.0 License)
-   https://github.com/huggingface/peft
-
-4. TRL - Train RL (Apache 2.0 License)
-   https://github.com/huggingface/trl
-
-5. Llama Model (Meta Community License)
-   https://www.llama.com/
-
-6. Groq API
-   See: https://console.groq.com/terms
-
-Please refer to their respective license files for complete license information.
-"""
