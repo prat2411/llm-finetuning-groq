@@ -75,3 +75,16 @@ def test_app_with_results(fake_results, monkeypatch):
     assert not app.exception
     assert app.dataframe[0].value["Average error (MAE)"].tolist() == ["$5.00"] * 3
     assert len(app.dataframe[1].value) == 2
+
+
+def test_example_product_gets_a_price_label(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "RESULTS_DIR", tmp_path)
+    monkeypatch.setenv("GROQ_API_KEY", "not-a-real-key")
+    monkeypatch.setattr("pricer.groq_price.ask_groq", lambda client, model, prompt: "45")
+    app = AppTest.from_file(APP, default_timeout=30).run()
+    app.session_state["title"] = "<b>Lamp</b>"
+    app.button[0].click().run()
+    assert not app.exception
+    label = app.get("html")[0].proto.body
+    assert "$45.00" in label
+    assert "&lt;b&gt;Lamp" in label  # typed HTML is shown as text

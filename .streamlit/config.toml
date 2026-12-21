@@ -1,0 +1,14 @@
+# Look of the demo, inspired by a supermarket shelf label.
+[theme]
+base = "light"
+primaryColor = "#1c1b19"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f4f6"
+textColor = "#1c1b19"
+linkColor = "#1f5fbf"
+borderColor = "#d5d8dd"
+showWidgetBorder = true
+baseRadius = "4px"
+headingFont = "'Barlow Condensed':https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap"
+headingFontSizes = ["3.2rem", "2rem", "1.6rem"]
+headingFontWeights = [700, 700, 600]
