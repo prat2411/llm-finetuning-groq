@@ -1,0 +1,1214 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B",
+  "adapter_repo": "Prats2425/price-estimator-lora",
+  "date": "2026-12-21",
+  "metrics": {
+    "n_items": 200,
+    "n_skipped": 0,
+    "mae": 66.98,
+    "median_abs_error": 34.73,
+    "pct_within_20": 20.5
+  },
+  "predictions": [
+    {
+      "title": "Penneed Ballpoint Pen with Gift Box, Retractable Pen for Men Women Executive Business Office School Supplies, Refillable 1.0mm Black Ink B5 (Gold)",
+      "true_price": 18.99,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "WORLDS BEST CABLES 6 Units - 18 Inch - Gotham GAC-1 Ultra Pro - Low-Cap (21pF/ft) Guitar Bass Effects Instrument, Patch Cable & Gold (6.35mm) Low-Profile R/A Pancake Type Connectors - Custom Made",
+      "true_price": 36.95,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Focusrite Scarlett 4i4 3rd Gen 4x4 USB Audio Interface Bundle with Knox Headphones and 2 XLR Cables (3 Items)",
+      "true_price": 249.0,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "DEPO 334-1137L-AS1 Compatible With Dodge Ram 1500 Pickup 13-15 Headlight Assembly Laramie Longhorn Projector Type Chrome LH Driver 68093217Acura CH2502244",
+      "true_price": 260.03,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Auertech Portable Washing Machine, 14lbs Mini Twin Tub Washer Compact Laundry Machine with Built-in Gravity Drain Time Control, Semi-automatic 9lbs Washer 5lbs Spinner for Dorms, Apartments, RVs",
+      "true_price": 98.99,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "Epson Exhibition Canvas, 23 Mil, 17\" X 40 Ft, Satin White",
+      "true_price": 119.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "NP Chalkboard Floral - Retractable Badge Reel with Swivel Clip and Extra-Long 34 inch Cord - Badge Holder Nurse Practitioner",
+      "true_price": 11.5,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "DIBON AUTO Headlight Assembly Compatible For 2005-2006 Toyota Tundra Double/Crew Cab 2005-2007 Sequoia Pickup Left and Right Pair Headlamps (Black Housing Amber Reflector)",
+      "true_price": 140.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Competition Clutch Disc and Pressure Plate Kit for Honda S2000 2000-2009 Ceramic 6 Puck Sprung Stage 4 8023-1620",
+      "true_price": 510.0,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "Royal Designs Marble Texture Drum Hardback Lamp Shade, White, 13\" x 14\" x 9\"",
+      "true_price": 54.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "UltraPro 72\" Monopod + Wireless Remote Bundle for Canon Digital Cameras, Includes UltraPro Bonus Microfiber Cleaning Cloth",
+      "true_price": 29.35,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "MagnaFlow 59929 Universal Catalytic Converter (Non CARB Compliant)",
+      "true_price": 231.0,
+      "prediction": 180.0,
+      "raw_answer": "180"
+    },
+    {
+      "title": "Poolmaster 72948 Minnesota Timberwolves NBA Pro Rebounder-Style Poolside Basketball Game , White",
+      "true_price": 175.9,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Digital Photo Frame 10.1 Inch, HAMTYSAN Smart Digital Picture Frame IPS Touch Screen, Built-in 16GB Storage, Auto-Rotate, Wood Effect, Easy Setup to Share Photos or Videos via Free App from Anywhere",
+      "true_price": 89.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "AVIDITI 22x14x12 Corrugated Boxes, Medium, 22L x 14W x 12H, Pack of 20 | Shipping, Packaging, Moving, Storage Box for Home or Business, Strong Wholesale Bulk Boxes",
+      "true_price": 43.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Blue Ocean 36\" RH019 Euro Style Stainless Steel Wall Mount Ultra Quiet Range Hood | 3-Speed Exhaust Fans | Ducted/Ductless Convertible Duct",
+      "true_price": 239.0,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "Moxyo Wireless Charger, Stylish Qi-Certified Wireless Charging Pad Compatible with iPhone Xs/Xs Max/Xr/X/8 Plus/8, Samsung Galaxy S9/S9+/S8/S8+/S7 and More (Silver w/Geometric Pattern)",
+      "true_price": 24.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "InkPro Replacement Ink Cartridge PFI-300 PFI300 Compatible for Canon imagePROGRAF PRO-300 Printer (10 Colors Set)",
+      "true_price": 75.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Diversitech WG840585 Motor, (Ddb) 1/3Hp, 115V, , Grey",
+      "true_price": 134.12,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Webcem Solar Shed Light Outdoor Indoor, 136LED 1000LM Solar Pendant Light with Remote Control, IP65 Waterproof, 4+1 Leaves 90°Adjustable Solar Powered Shed Light for Yard Garage Gazebo Porch",
+      "true_price": 77.96,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "FireFly Home and Décor Designer Neon LED Signage Wall Light Hanging Decoration for Kids Room,Living Room,Special Occasion and Holidays 12V Power Supply - Crypto Currency 18 x 15(LED Crypto 18 x 15)",
+      "true_price": 65.34,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "3dRose ph_77236_1 Awesome Koi Fish-Tile Pen Holder, 5-Inch",
+      "true_price": 46.42,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Ceramic Talavera Mexican Tile 4x4\", 9 Pieces (NOT Stickers) A1 Export Quality! - EX65A",
+      "true_price": 29.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Genuine Xerox Black High Capacity Toner-Cartridge for the Phaser 6120/6115MFP, 113R00692",
+      "true_price": 29.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Big Dot of Happiness Lumberjack - Channel the Flannel - Bear and Lumberjack Lawn Decorations - Outdoor Buffalo Plaid Yard Decorations - 10 Piece",
+      "true_price": 34.99,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "NewPower99 Battery Kit for Samsung Galaxy Tab S3 9.7 SM-T820, SM-T825, SM-T827 with Tools, Video Instructions, Long Life Battery",
+      "true_price": 54.95,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Slitting/Slotting Saw Holder with Circular Saw Blade Machine Tools ((R8 Shank (7/16\" UNF)))",
+      "true_price": 39.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "ACDelco GM Original Equipment FW339 Front Wheel Hub and Bearing Assembly with Wheel Speed Sensor and Wheel Studs",
+      "true_price": 215.33,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "GoDpsMusic 6 String Sawtooth Natural Series Left Handed Mahogany 24 Fret Electric Guitar w Single Coil Pickups, Gig bag & ChromaCast Accessories, (ST-M24-NAT-LH-NSG-KIT-3)",
+      "true_price": 306.47,
+      "prediction": 150.0,
+      "raw_answer": "150"
+    },
+    {
+      "title": "Dewalt De0892 Detector For Dw088/089 Lasers",
+      "true_price": 177.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "3D Tree Hole Branches 075 Stair Risers Decoration Photo Mural Vinyl Decal Wallpaper Murals Wallpaper Mural US Lemon (15x H:18cm x W:94cm (7\"x37\"))",
+      "true_price": 129.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "3W Floor Mats Compatible for Benz C-Class 2015-2021 TPE All Weather Custom Fit Floor Liner for Benz C-Class 1st and 2nd Row Full Set Car Mats (for Sedan Only), Black",
+      "true_price": 149.99,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Gizhome 100FT Double Sided Heavy Duty Mounting Tape, Heat Resistant High Adhesion Transparent Strong Adhesive Removable",
+      "true_price": 26.9,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "4LT LUMINETTE Vanity Opal GLS BSN",
+      "true_price": 99.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Backyard Discovery Buckley Hill Wooden Swing Set, Made for Small Yards and Younger Children, Two Belt Swings, Covered Mesh Fort with Canopy, Rock Climber Wall, 6 ft Slide Green",
+      "true_price": 499.0,
+      "prediction": 150.0,
+      "raw_answer": "150"
+    },
+    {
+      "title": "Remote Control 10X Magnifying Glass with Light, 2-in-1 Magnifier Large Base & Clamp,Real Glass 3 Color Modes 10 Stepless Dimmable,Adjustable Arm Hands Free Magnifying Lamp for Close Work.",
+      "true_price": 39.99,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "DALDED LED Light Kit for Lego Sonic Green Hill Zone 21331, Compatible with Lego 21331, Lighting Your Toy for Sonic Green Hill Zone - Without Model (Classic Version)",
+      "true_price": 24.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "SPEC-D TUNING Smoke Lens LED Bar Tail Lights Compatible with 2012-2014 Ford Focus Hatchback Left + Right Pair Assembly",
+      "true_price": 249.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "SP Air Corporation SP-8102BU 1/4-Inch Hex Impact Driver",
+      "true_price": 204.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "18 Inch White Undermount Kitchen Sink - Lordear 18 x 18 Inch Deep Single Bowl White Small Bar Prep Sink Round RV Sink With Accessories for Modern Kitchen",
+      "true_price": 179.0,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "Adams PowerEstimator Construction Pro Estimating Software, 9 x 11.5 Inches (ALB503SW)",
+      "true_price": 19.5,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "ICI T4130-304M Stainless Steel 6.5\" Wide Rocker Panel - 12 Piece",
+      "true_price": 293.8,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Tyger Auto T1 Soft Roll-up Truck Bed Tonneau Cover Compatible with 1982-2013 Ford Ranger; 1994-2010 Mazda B-Series | Fleetside 6' Bed | TG-BC1F9025 | Vinyl",
+      "true_price": 207.0,
+      "prediction": 180.0,
+      "raw_answer": "180"
+    },
+    {
+      "title": "8 Pack Spanish Welcome Banner Bienvenidos Spanish Banner Motivational Banner Aprender Inspirational Poster with 50 Pieces Adhesive Dots for Toddler Kids Student Display Classroom School",
+      "true_price": 11.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Swing-N-Slide Scout Custom DIY Play Set Hardware Kit (wood not included) Brown",
+      "true_price": 107.97,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "Aeromotive 13304 Regulator, X1 Adjustable, 3-15psi.313 Valve, (2)-08inlets, -08 return",
+      "true_price": 269.95,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Appliance Buddy Appliance Mover - Appliance Slider for Ultimate Floor Protection - Premium Appliance Moving Mat for Tile Floors and Hardwood Floors - Glides Easy and Makes Moving Appliances A Breeze",
+      "true_price": 74.99,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "HIIMIEI 8.5x11 Acrylic Sign Holder Horizontal Table Menu Display Stand, Clear Plastic 8.5x11 Double Sided Picture Frames for Desk Display(12 Pack)",
+      "true_price": 61.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Nihewo 2Packs 4S Lipo Battery Pack, 14.8V Lipo Battery 3300mAh 80C XT60 Connector Compatible with Axial E-flite RC Airplane Plane Quadcopter Drone EDF Jet Car Truck Vehicle Boat Models",
+      "true_price": 47.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "DEWALT 20V MAX* XR Impact Driver with Bluetooth Kit (DCF888P2BT)",
+      "true_price": 452.53,
+      "prediction": 180.0,
+      "raw_answer": "180"
+    },
+    {
+      "title": "Fireside Chimney Supply FireFlex 316Ti Smooth Wall Chimney Liner - 4in x 25ft",
+      "true_price": 491.04,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Sapphire Radeon HD 5450 1 GB DDR3 HDMI/DVI-D/VGA PCI-Express Graphics Card 100292DDR3L",
+      "true_price": 99.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "qBoxMini DIY IOT Enclosure Plus Kit (One SMA), IOT Enclosure for Arduino MKR Feather ESP32 Cellular LoRa WiFi Board, Waterproof IP65 Enclosure with Glands, prototyping PCB, connectors Set and SMA",
+      "true_price": 24.95,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "Bluetooth Shipping Label Printer 4X6 - Wireless Thermal Label Printer for Shipping Packages & Small Business - Thermal Shipping Label Printer Support with Phone, Compatible with Etsy , Shopify, UPS",
+      "true_price": 139.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Vox V847-C Wah Pedal",
+      "true_price": 229.99,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "Braiding Sign, TOPKING Signage, LED Neon Open, Store, Window, Shop, Business, Display, Grand Opening Gift",
+      "true_price": 129.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "sabermaster TCG Playmat yugioh playmat Table Mats Size 70X40 cm Mousepad Compatible for MTG RPG CCG Trading Card Game Play mats Original Play Mat Art Designs & Accessories (2)",
+      "true_price": 21.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Panasonic SDR-S26 SD Camcorder (Black)",
+      "true_price": 89.8,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "FESTOOL Festool MW 1000 Mobile MFT Wo",
+      "true_price": 573.9,
+      "prediction": 150.0,
+      "raw_answer": "150"
+    },
+    {
+      "title": "K&N Engine Air Filter: High Performance, Premium, Powersport Air Filter: Fits 1987-2002 DUCATI (900SS i.e, Monster 600, 900, 600SS, 750SS, 900SS, M750, 900s, SuperLight, M600, 750 Paso) DU-0900",
+      "true_price": 78.98,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "RC Car Light Receiver Cord, Third Channel Switch Remote Control Lights Receiver Cord RC Controller Switch Accessory Model Car Accessories Rc Light Controller",
+      "true_price": 9.5,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "Hot Wheels Toy Car Track Set City Dragon Launch Transporter & 1:64 Scale Car, Stores Up to 5 Vehicles",
+      "true_price": 15.79,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Progress Lighting P2524-30 AirPro Hugger Ceiling Fans, 42-Inch Diameter x 8-3/8-Inch Height, White",
+      "true_price": 94.36,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "Sonnet Allegro Pro USB 3.2 Type A PCIe Card (Four SuperSpeed 10Gbps USB Connectors)",
+      "true_price": 139.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "KUNFINE Android Radio CarPlay & Android Auto Autoradio Car Navigation Stereo Multimedia Player GPS Touchscreen RDS DSP BT WiFi Headunit Replacement for Honda Civic 2012-2015, if Applicable",
+      "true_price": 106.0,
+      "prediction": 150.0,
+      "raw_answer": "150"
+    },
+    {
+      "title": "Front Lower Control Arm with Ball Joint Pair Set of 2 for 09-13 Murano",
+      "true_price": 209.99,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Monster High New News Doll",
+      "true_price": 59.75,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Apple 13in MacBook Pro, Retina Display, 2.3GHz Intel Core i5 Dual Core, 8GB RAM, 128GB SSD, Silver, MPXR2LL/A (Newest Version) (Renewed)",
+      "true_price": 379.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "6-Pack Solar Dark Brown Finish Post Deck Fence Cap Lights for 6\" X 6\" Vinyl/PVC or Wood Posts with White LEDs and Vertical-Lined Clear Lens",
+      "true_price": 69.0,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Wymisnit 01AV406 Laptop Battery Replacement for Lenovo ThinkPad T460S T470S Series Notebook Internal 01AV405 00HW025 SB10J79003 00HW038 00HW024 01AV462 01AV407 01AV408 11.46V 27Wh 2274mAh 3-Cell",
+      "true_price": 31.74,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "Propackagingsupply 6 Per Page FBA Laser/Ink Jet Shipping Labels 6 up Barcode Product ID Label (500 Sheets)",
+      "true_price": 60.99,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "SMSL SA100 Bluetooth 5.0 Amplifier 50W x 50W Power 2 Channel Stereo Audio Amplifier Treble Bass Desktop Amp (Blue)",
+      "true_price": 57.0,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Vinyl Wall Decal Beauty Salon for Pet Grooming Paw Scissors Stickers Large Decor (1221ig) Dark Blue",
+      "true_price": 29.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "SmartSign Pack of 100 Yellow Plastic Tags with Wires, 4.75 x 2.375 inch, Metal Eyelet, 10 mil Tear-Proof Polylith Plastic Size 5, Writable",
+      "true_price": 30.95,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "Ekena Millwork BKTM01X10X12SAU 1 2\" W x 10\" D x 12\" H Austin Wrought Iron Bracket (Single Center Brace)",
+      "true_price": 80.38,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Mintcraft #219-2458 Blkn Rbr Leg Tip 1-1/8 Set of 4",
+      "true_price": 10.6,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "Elite Core Neutrik PowerCon Power Extension Cable | 3' ft | PC14-AB-3 | Made in the USA |",
+      "true_price": 55.99,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "PhotoHighQuality Photo 2X BN-V408 Batteries + Charger, Compatible for JVC GR-D70U, JVC GR-D72U, JVC GR-D73U, JVC GR-D90U, JVC GR-D93U,",
+      "true_price": 39.89,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Faux Tin Glue up Drop in Ceiling Tile #TD04 Antique Silver. Pack of 10 2'X2' tiles covers 40 sq.ft. Easy to install PVC panels, great for DIY projects - antique vintage look ceiling, 3D wall paneling",
+      "true_price": 159.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "QINGQIU 12 PCS Christmas Mini Squeeze Balls with Water Beads Stress Relief Toys for Kids Girls Boys Stocking Stuffers Christmas Party Favors Gifts",
+      "true_price": 17.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Fuel Gas Pump And Sending Unit for 98-01 Dodge Ram 1500 2500 3500 Pickup Truck",
+      "true_price": 79.95,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Death By Audio Echo Master Vocal Delay & Preamp w/Effects Loop Pedal",
+      "true_price": 300.0,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "RESHY High Precision 30kg x 1g Industrial Counting Scale Lab Scale Digital Kitchen Scale Large Food Gram Scale Jewery Scientific Scale,for Laboratory,Jewelry,Coins,Parts,Cooking,Baking,CE Certified",
+      "true_price": 159.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Banpresto Boa Hancock Figure B, Jeans Freak Series Volume 7 Action Figure (1 Piece), 7.1\"",
+      "true_price": 46.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Flashpoint R2 Pro 2.4GHz Transmitter for Fuji (XPro-F)",
+      "true_price": 69.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Franklin Iron Works Ulric Heritage Bronze Linear Pendant Chandelier 29 3/4\" Wide Farmhouse Rustic Clear Glass Cylinder Shade 8-Light Fixture for Dining Room Living House Home Foyer Kitchen Island",
+      "true_price": 399.99,
+      "prediction": 200.0,
+      "raw_answer": "200"
+    },
+    {
+      "title": "Kaiyodo Revoltech Series No.045 SciFi Super Poseable Action Figure Iron Man Mark 01",
+      "true_price": 96.71,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Play Platoon Cowboy Party Hats for Kids",
+      "true_price": 29.99,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "Raspberry Pi 3 Model B+ Aluminum Case Metal Shell Support Raspberry Pi 3 Model B B Plus (Silver)",
+      "true_price": 14.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Caran d'Ache 849: Metal Pen Ballpoint Red, Red Cartridge (849.020)",
+      "true_price": 22.0,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Wagner Spraytech 0529042 Control Spray 250 HVLP Stain Sprayer for Staining and Sealing Indoor/Outdoor Home Projects",
+      "true_price": 86.9,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Battalion Hanger, Bracket, Kit",
+      "true_price": 80.44,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "BDTCTK 1:32 Compatible for BMW M8 Model Car Toy, Zinc Alloy Pull Back Toy car with Sound and Light for Kids Boy Girl Gift(Green)",
+      "true_price": 17.89,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "DEA A4352 Front Lower Engine Torque Strut Mount",
+      "true_price": 24.59,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Evergreen HSHB2005 Cylinder Head Gasket Set Head Bolt",
+      "true_price": 59.69,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Allied Brass 953G-PC Vanity Top 2 Ring Groovy Accents Guest Towel Holder, Polished Chrome",
+      "true_price": 126.59,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Berta (6 Pieces) 1-1/4 inch Overlay, 90 Degree Restricted Opening Angle, Soft Closing, 6-Ways 3-Cam Adjustment, Concealed Face Frame Kitchen Cabinet Door Hinges with Screws (1 1/4\" Overlay, 6 Pieces)",
+      "true_price": 24.66,
+      "prediction": 16.0,
+      "raw_answer": "16"
+    },
+    {
+      "title": "Arnott AS-3323 New Front Rt Eibach Air Strut - 11-15 Jeep Grand Cherokee (WK2) w/Quadra-Lift, w-w/out sport",
+      "true_price": 751.47,
+      "prediction": 230.0,
+      "raw_answer": "230"
+    },
+    {
+      "title": "Kinesis Freestyle2 Keyboard for PC Kb800pb-US",
+      "true_price": 89.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Gorgeri Square Port USB Panel Flush Mount Extension Cable Car Boat Dash Flush Mount Port 3.5mm AUX Jack Extension Cable Mounting Panel with Buckle",
+      "true_price": 10.35,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Rurili 30 Pcs Mini Metal Unicorn Shape Thumbtack Push Pins for Home Decor, Documents, Organization, Photos Wall, Maps, Bulletin Board or Cork Boards (Silver)",
+      "true_price": 13.99,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "Empava 24\" Single Wall Ovens 10 Cooking Functions W/Rotisserie Electric LED Digital Display Touch Control Built-in Convection 24 Inch, SXC02, Stainless Steel",
+      "true_price": 654.14,
+      "prediction": 180.0,
+      "raw_answer": "180"
+    },
+    {
+      "title": "KYX Racing Hardened Steel Center Drive Shaft Upgrades Parts Accessories for RC Crawler Car Axial Capra Unlimited Trail Buggy UTB",
+      "true_price": 46.99,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "Travelpro Platinum Elite Slim Business Laptop Briefcase, Fits up to 15.6 Inch Laptop, Work School Travel, Men and Women, Shadow Black",
+      "true_price": 213.83,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "MagnaFlow Performance Muffler 14716: 2.5\" Inlet/Outlet, Universal Fit, Stainless Steel, Brushed Finish",
+      "true_price": 142.0,
+      "prediction": 230.0,
+      "raw_answer": "230"
+    },
+    {
+      "title": "2) Rockford Fosgate R168X2 6x8\" 110W 2 Way + 2) R165X3 6.5\" 90W 3 Way Speakers",
+      "true_price": 139.98,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "Centric 903.40028 - OE Plus Front And Rear Brake Kit",
+      "true_price": 232.82,
+      "prediction": 230.0,
+      "raw_answer": "230"
+    },
+    {
+      "title": "MGP Caliper Covers 13007SCV5RD C5 & Corvette Red Caliper Covers - Engraved Front & Rear44; Set of 4",
+      "true_price": 289.0,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "Diversitech UC2436-3 Ultralite Condenser Pad, 24 x 36 x 3\"",
+      "true_price": 80.39,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Steering Wheel, Carbon Fiber Automotive Racing Nappa Perfo ed Leather Fit for GR Supra A90 2020+",
+      "true_price": 447.74,
+      "prediction": 180.0,
+      "raw_answer": "180"
+    },
+    {
+      "title": "Hunter Fan Company, 51092, 42 inch Builder Brushed Nickel Low Profile Ceiling Fan with LED Light Kit and Pull Chain",
+      "true_price": 111.0,
+      "prediction": 230.0,
+      "raw_answer": "230"
+    },
+    {
+      "title": "Marvel Legends Series X-Men 6-Inch Archangel Action Figure",
+      "true_price": 98.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Lissi Umbrella Stroller Twin Set with 2 Baby Dolls",
+      "true_price": 40.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Matalde Modern Ceiling Fan with Lights Remote Control, Bladeless Ceiling Fan with 3 Color Dimmable LED Light, 6 Gear Wind Speed Flush Mount Smart Ceiling Fan Light for Bedroom Living Room Kitchen",
+      "true_price": 79.99,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "DC Super Hero Girls: Harley Quinn Mini Vinyls",
+      "true_price": 25.45,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "FIA SP88-5 BLACK Universal Fit Truck Bucket Seat Cover (Black)",
+      "true_price": 140.8,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Hp Pavilion P7-1257c Motherboard Aahd3-hb Hibiscus 655590-003 655590-001 Rev.0k",
+      "true_price": 59.86,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Kamashaa Motor Radiator Compatible with 1991-2001 Jeep Cherokee XJ Comanche 2.5L 4.0L AT MT, 4 Rows All Aluminum Radiator",
+      "true_price": 199.0,
+      "prediction": 180.0,
+      "raw_answer": "180"
+    },
+    {
+      "title": "Molbory Wooden Book Light,Novelty Folding Book Lamp, Folding Night Light Warm White,USB Rechargeable Wooden Table Lamp,Magnetic Design- Creative Gift Home Office Decor for Family Girlfriend",
+      "true_price": 24.99,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "Ceiling Light Modern LED 95W Dimmable Remote Control Gold Chrome 10 Ring 8200LM Flush Mount Light Fixture for Living Room Bedroom Kitchen Light fixtures Ceiling Mount 3 Color Ceiling Lighting",
+      "true_price": 128.16,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "LSSAGOON Backpack for Women Teen Kids Girls, Water Resistant Casual Daypack Fits Laptop with USB Charging Port,Cute Bookbag for Travel,School,Hiking,Gift…",
+      "true_price": 33.99,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "Agirlgle Wood Building Blocks Set for Kids 24 Pcs Rainbow Stacker Stacking Game Construction Building Toys Set Preschool Colorful Learning Educational Toys - Geometry Wooden Blocks for Boys & Girls",
+      "true_price": 29.96,
+      "prediction": 20.0,
+      "raw_answer": "20"
+    },
+    {
+      "title": "Neporal Full Spectrum Light Bulb, 6000K Natural Sunlight Bulbs, Cool White, 9W 60W Equivalent A19, E26/E27 LED Light Bulbs for Study Office Bedroom Living Room, Pack of 3",
+      "true_price": 18.59,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Lcaoful 36\" Ceiling Fans with Lights Remote Control for Small kitchen Dining Room, Brush nickel DC Motor 6-Speeds Ceiling Fan Light with Dual-finish blades.",
+      "true_price": 109.74,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "OREDY Pair of 2 Rear Struts & Coil Spring Assembly for 2007-2010 Chrysler Sebring 2008-2014 Dodge Avenger - 171126",
+      "true_price": 106.88,
+      "prediction": 180.0,
+      "raw_answer": "180"
+    },
+    {
+      "title": "Blanco 230966 Valea Stainless Steel Sink Grid, Medium",
+      "true_price": 92.88,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Alvin's Cables Timecode Cable for Tentacle Sync Timecode Generator to ARRI Alexa Sound Devices 3.5mm TRS to 5 Pin Cable 50cm| 19.7inches",
+      "true_price": 45.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "LINKUP – [40Gbps Certified Cat8 Ethernet Patch Cable Double Shielded┃2000MHz (2GHz) Cat8.1┃Future Proof LAN Wires Compatible with Cat7A, Cat7, Cat6A, 25G, 10G, 1G Network [Yellow] - 50ft (15M)",
+      "true_price": 50.96,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Samsung Galaxy A71 A716U, 5G, US Version, 128GB, 6GB, Prism Cube Black - For T-Mobile Only (Metro, Mint, Ultra)",
+      "true_price": 319.99,
+      "prediction": 400.0,
+      "raw_answer": "400"
+    },
+    {
+      "title": "ReadyLift 69-8020 Smart Suspension Technology Lift Kit",
+      "true_price": 699.95,
+      "prediction": 230.0,
+      "raw_answer": "230"
+    },
+    {
+      "title": "SCITOO CO 22033C A/C Compressor Pump Compatible for J-eep Grand for Cherokee 4.7L 1999 2000 2001 2002 2003 2004",
+      "true_price": 168.84,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "PS5 Cooling Fan for PS5 Playstation 5 Console,PS5 Stand with Cooling Fan and Controller Charger, with Fast AC Adapter 5V/3A, Adjustable Fans Speed, LED Indicators and Game Slots.",
+      "true_price": 26.99,
+      "prediction": 50.0,
+      "raw_answer": "50"
+    },
+    {
+      "title": "Gel Earpads for AirPods Max Ear Cups Magnetic Ear Cushions with Silica Gel, Breathable Mesh Fabric, Memory Foam and Magnet Black",
+      "true_price": 37.99,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "AiFanS Treasure Chest for Kids Prizes,Plastic Treasure Chest with 320 Treasure Gold Coins and Gems/Jewels- Perfect for Pirate Themed Parties and Games",
+      "true_price": 22.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Evan Fischer Radiator Cooling Fan Assembly Compatible with 2007-2011 Toyota Camry, 2005-2018 Avalon, Fits 2007-2012 Lexus ES350, Dual Fan with Tow Package",
+      "true_price": 137.34,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "NICKSTON Red Sparkling Glitter Slim Band Compatible with Fitbit Versa 3 and Sense Smartwatches Elegant Soft Leather Strap Bracelet (3. Gold Color Buckle Adapters, for Versa 3)",
+      "true_price": 25.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Genuine Jeep Accessories 82210323 Black Vehicle Cover",
+      "true_price": 233.33,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "2pcs 2.4G 7DB Flat Directive Antenna Range Extender & 2pcs 2.4G 8DB Omni-Directional Signal Range Booster Kit for DJI Mavic PRO DJI Maivc Air DJI Spark",
+      "true_price": 59.99,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "WeChef Garbage Disposal with Power Cord for Kitchen Waste Operation Continuous Feed 2600 RPM Disposer Black",
+      "true_price": 83.9,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Amora Lighting AM282HL12B Lighting Tiffany Style White Ceiling Fixture",
+      "true_price": 130.0,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "The Puppet Company - Carpet-Unicorn, White (PC008041)",
+      "true_price": 19.0,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Lorell Bell Chair Glide, 2.5\", Black",
+      "true_price": 19.5,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "KNIPEX Tools Insulated Tool Set, 5 pc. (9K989820US)",
+      "true_price": 111.17,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Canon 2585A001 52mm Drop-in Circular Polarizing Filter PL-C 52 (White)",
+      "true_price": 186.5,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "QSC Side Indicator Turn Signal Light Assembly Set LH RH Side compatible with Volvo VNL",
+      "true_price": 45.55,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "APPS2Car 13'' Gooseneck Car Phone Holder,Heavy Duty Phone Holder for Truck, [Flexibile Long Arm] [Anti shake stabilizer]Windshield Car Phone Mount Suction Cup,Fit For iPhone, Samsung &Other Cellphone",
+      "true_price": 16.98,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Lenovo IdeaPad 1 Laptop, 14\" HD Anti-Glare Display, Intel Quad-Core Pentium Silver N5030 (Beat i3-1005G1), Intel UHD Graphics, 4GB DDR4 RAM, 384gb SSD, Windows 11 in S Mode, 1 Year Microsoft 365",
+      "true_price": 269.0,
+      "prediction": 399.0,
+      "raw_answer": "399"
+    },
+    {
+      "title": "Melling 4208C Stock Replacement Timing Chain",
+      "true_price": 44.21,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Grundfos 96693071 Pump MQ Protective Keypad Cover",
+      "true_price": 145.09,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "SaniteModar 36-inch Linear Shower Drain with Removable Square Hole Panel by Using Brushed 304 Stainless Steel Process, Linear Drain with Adjustable Feet and Hair Strainer…",
+      "true_price": 80.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Zune 30 GB Digital Media Player (Black)",
+      "true_price": 179.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Autoloc Power Accessories 9704 2 Door Remote Central Lock Kit with Remotes",
+      "true_price": 147.93,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "HP 2021 Newest 15.6 HD Laptop for Business and Student, WLED-Backlit Display, AMD Athlon Gold 3150U (Up to 3.3Ghz), 8GB RAM, 512GB PCIe SSD, HDMI, USB-A&C, w/Ghost Manta Accessories (Chalkboard Gray)",
+      "true_price": 479.0,
+      "prediction": 500.0,
+      "raw_answer": "500"
+    },
+    {
+      "title": "279838 Dryer Heating Element &279816 3387134 3977767 Dryer Thermostat Kit,3392519 Thermal Fuse Combo Set By prime&swift,Replacement for 3403585,8565582",
+      "true_price": 27.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Premier Copper Products BS15FDB2 15-Inch Universal Square Fleur De Lis Hammered Copper Bar Sink with 2-Inch Drain Size, Oil Rubbed Bronze",
+      "true_price": 247.0,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "Digital Nc 2 Pack High Capacity ENEL22 (Aka, Nikon ENEL22, Mfg# 3768) Replacement 'Intelligent' Batteries (2 Units) (1200Mah Each)",
+      "true_price": 39.99,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "VLAND LED Smoked Taillights Compatible For [ Toyota Camry 2012 2013 2014] With LED Running & Brake Lights, Turn Signal & Reverse Lights (No included the bulbs, Use your Factory halogen)",
+      "true_price": 239.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Wireless HDMI Transmitter and Receiver Wireless HDMI Kit Supporting Ultra HD Resolution Wireless 4K Transmission, for Streaming Video/Audio from Laptop, HDTV/Projector for Home Theater, Conferences",
+      "true_price": 129.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Sekonic L-358 Flash Master Light Meter",
+      "true_price": 198.95,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "Polished Nickel Deco Step Style 2 Gang Combination Switch Plate - 1 Toggle Light Switch Opening 1 GFI/Rocker Opening",
+      "true_price": 16.95,
+      "prediction": 16.0,
+      "raw_answer": "16"
+    },
+    {
+      "title": "CashFlow 101 game - CashFlow Board Game by Rich Dad Poor Dad Robert Kiyosaki + FREE Expedited Shipping",
+      "true_price": 68.0,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Mondrian Blocks - Blue Edition (Parents’ Choice Award Winner) - Brain Teaser STEM Puzzle Game",
+      "true_price": 29.99,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Emily Rose 18 Inch Doll Pink Heart Bedding for Doll Beds Cribs & Cradles | Reversible 5 PC 18\" Doll Bedding Set",
+      "true_price": 23.75,
+      "prediction": 50.0,
+      "raw_answer": "50"
+    },
+    {
+      "title": "Garmin 010-12402-10 GT15M-TM Transom-Mount Transducer with Mid-Chirp, Black",
+      "true_price": 138.74,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "3D MAXpider Cargo Custom Fit All-Weather Floor Mat for Select Fiat 500 Models - Kagu Rubber (Black)",
+      "true_price": 81.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "AKDY RH0475CFL Range Hood, 30 in, Black Painted",
+      "true_price": 199.99,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Anatolian Puzzle - Odyssey, 3000 Piece Jigsaw Puzzle, 4920",
+      "true_price": 35.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Chloe Lighting CH854010CL09-SF1 Industrial Industrial-Style 1 Light Rubbed Bronze Semi-Flush Ceiling Fixture 9\" Shade",
+      "true_price": 48.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "DDM Tuning Ultra HID Bulbs, OEM Quality, 20% Brighter, D1R 5500K Pair",
+      "true_price": 69.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Sargent Art - SAR173696 Washable Art-Time Tempera Paint, White, 1 Gallon, 128 Fl Oz (Pack of 1)",
+      "true_price": 24.19,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "New Replacement seat cover fits Yamaha Mountain Max 500 600 700 1997-03 Phazer 500 1999-00 517",
+      "true_price": 138.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "CORSAIR Dominator Platinum RGB 32GB (2x16GB) DDR4 3200 (PC4-28800) C16 1.35V AMD Optimized Memory- Black",
+      "true_price": 124.0,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "Taco 0014-004RP Series Replacement Cartridge Assembly",
+      "true_price": 309.44,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Exotic Electric Guitar Body Blank Wood Variety of Exotic Luthier Wood to Choose From (Black Walnut)",
+      "true_price": 96.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Lusheer Ladder Stabilizer Accessory for Roof Gutter, Wing Span/Wall Ladder Standoff, Heavy Duty, Easy Use, 375 lbs Weight Rating…",
+      "true_price": 53.95,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Worldmotop Engine Guard Highway Crash Bars Replacement for BMW G310GS G310 GS G310R 2017 2018 2019 2020(Upper)",
+      "true_price": 105.0,
+      "prediction": 110.0,
+      "raw_answer": "110"
+    },
+    {
+      "title": "Amana Tool - SC587 Carbide Tipped 3-Wing Beveled Reversible Stile & Rail 2-13/32 Dia x 1 x",
+      "true_price": 71.23,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Martin Logan Motion 15i Bookshelf Speaker Matte White (Each)",
+      "true_price": 359.99,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "Canon EOS Rebel T7 Digital SLR Camera with EF-S 18-55mm IS II (2727C00 USA), Canon EF 75-300mm Lens and 500mm PRESET Lens with T-Mount Adapter and 22PC Professional Bundle",
+      "true_price": 819.0,
+      "prediction": 199.0,
+      "raw_answer": "199"
+    },
+    {
+      "title": "Standard-Sized Card Organizer for Wooden Artist Case",
+      "true_price": 39.99,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Seracle Multifunction Case Deluxe Bag Protective Dust Cover for JBL Partybox 310 Portable Party Speaker",
+      "true_price": 36.99,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "ANZO USA 111207 GMC SIERRA 99-06 / YUKON/ XL 00-06 / DENALI MODELS 01-06 CRYSTAL HEADLIGHTS BLACK w/ HALO & LED",
+      "true_price": 182.28,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "200 ' feet True 14 Gauge AWG CCA Speaker Wire Car Home Audio Sky High Car Audio ft",
+      "true_price": 44.95,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Tripp Lite T1 Shielded RJ48C Cross-over Cable (RJ45 M/M), 3-ft. (N266-003)",
+      "true_price": 26.72,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "CASAR HJ4022 Dual Swing Gate Opener Light Duty Automatic Gate Motor for Double Swing Gate Up to 12ft per Arm, Electric Driveway Gate Operator AC Powered with Remote Control Kit Solar Compatible",
+      "true_price": 299.0,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "MATX M.2 A 1155 Motherboard, DDR3 1066/1333/1600MHz Computer Mainboard, Supports VGA+HDMI+DVI Dual Output, Supports NVME+NGFF + SATA2.0 Channel",
+      "true_price": 46.61,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Terra by Battat – Electronic Dinosaur with Light & Sound – Utahraptor Toy for Kids Age 3+",
+      "true_price": 11.95,
+      "prediction": 30.0,
+      "raw_answer": "30"
+    },
+    {
+      "title": "Xapolu 70W LED Canopy Light, 9800 Lums(300W HID Replacement) 5000K Bright White IP65 Waterproof Outdoor Canopy LED Lights for Garage, Shop and Gas Station, AC100-277V, UL/DLC Listed",
+      "true_price": 53.99,
+      "prediction": 150.0,
+      "raw_answer": "150"
+    },
+    {
+      "title": "Pro Comp Alloys Series 50 10 Gauge Wheel with Satin Black Finish (20x9\"/8x6.5\")",
+      "true_price": 243.33,
+      "prediction": 230.0,
+      "raw_answer": "230"
+    },
+    {
+      "title": "48W LED Black Light Bars, Outdoor Color Changing Led Stage Landscape RGB Lights, UV Black Lights for Glow Party, IP65 LED Flood Light with Remote for Birthday, Christmas, Body Paint",
+      "true_price": 22.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "EMART Photography C Stand with Boom Arm, 10ft/300cm Adjustable Heavy Duty Light Cstand with 4.2ft/128cm Holding Arm, 2 Pieces Grip Head for Video Reflector, Moonlight, Softbox",
+      "true_price": 119.99,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "GE WH07X10019 Drive Pulley for Washer",
+      "true_price": 39.5,
+      "prediction": 10.0,
+      "raw_answer": "10"
+    },
+    {
+      "title": "SKIWAMural Self Adhesive Wallpaper Roll Paper of Japanese Print Motifs on Fabric and Picture with Leaves, Removable Peel and Stick Wallpaper Decorative Wall Mural Posters Home Covering Interior Film",
+      "true_price": 104.88,
+      "prediction": 15.0,
+      "raw_answer": "15"
+    },
+    {
+      "title": "Westinghouse Lighting 7225500 Julien, Modern Industrial Ceiling Fan with Remote Control, 54 Inch, Brushed Nickel Finish",
+      "true_price": 187.09,
+      "prediction": 160.0,
+      "raw_answer": "160"
+    },
+    {
+      "title": "SuppliesOutlet Compatible Toner Cartridge Replacement for Lexmark X651 / X651A11A / X651H04A / X651H11A / X651H21A (Black,1 Pack)",
+      "true_price": 144.29,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "Lippert RV Road Armor™ Tandem Shock Absorbing Equalizer Kit - Blue",
+      "true_price": 377.35,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "WILD HEART Waterproof Bag 55L 66L 77L Motorcycle Dry Duffel Bag for Travel,Motorcycling, Cycling,Hiking,Camping (77L, Yellow)",
+      "true_price": 79.0,
+      "prediction": 100.0,
+      "raw_answer": "100"
+    },
+    {
+      "title": "For Volvo C70 S70 V70 V40 S40 AC Compressor & A/C Clutch - BuyAutoParts 60-01591NA New",
+      "true_price": 280.41,
+      "prediction": 130.0,
+      "raw_answer": "130"
+    },
+    {
+      "title": "BAIONE Motorcycle Driver Passenger Seat Compatible with Harley Sportster XL883 XL1200 X48 2004-2015 Two Up One Piece Rider Leather Cushion Pad (A)",
+      "true_price": 188.0,
+      "prediction": 120.0,
+      "raw_answer": "120"
+    },
+    {
+      "title": "Metabo HPT 36V MultiVolt™ Cordless Rotary Hammer Drill Kit | SDS Plus | 1-1/8-Inch | Reactive Force Control | 3 Modes | Optional AC Adapter | DH36DPA",
+      "true_price": 379.0,
+      "prediction": 180.0,
+      "raw_answer": "180"
+    }
+  ]
+}
