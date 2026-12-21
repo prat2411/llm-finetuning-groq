@@ -39,8 +39,8 @@ def fake_results(tmp_path):
 
 
 def test_missing_results_are_shown_as_tbd(tmp_path):
-    assert results_table(tmp_path).count("TBD after training run") == 3
-    assert "TBD after training run" in build_card(tmp_path)
+    assert results_table(tmp_path).count("TBD (not run yet)") == 3
+    assert "TBD (not run yet)" in build_card(tmp_path)
 
 
 def test_card_uses_the_numbers_from_the_files(fake_results):

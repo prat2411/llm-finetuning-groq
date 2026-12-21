@@ -12,7 +12,7 @@ import argparse
 import config
 from pricer.results import RESULT_FILES, load_json
 
-TBD = "TBD after training run"
+TBD = "TBD (not run yet)"
 START, END = "<!-- RESULTS START -->", "<!-- RESULTS END -->"
 
 

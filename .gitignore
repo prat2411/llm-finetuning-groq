@@ -26,3 +26,6 @@ results/.cache/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Download from Colab (its content is committed in results/ and data/)
+results.zip

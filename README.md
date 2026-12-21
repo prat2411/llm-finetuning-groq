@@ -9,10 +9,11 @@ Colab GPU and compares it with the same model before training and with a larger 
 The idea of predicting prices from product descriptions comes from a course example (Ed Donner's
 LLM engineering course), and the source data is his public dataset.
 
-**Status:** the code is ready; the training run has not been done yet.
+**Result:** after about 15 minutes of training on a free T4 GPU, the average error on 200 unseen products
+fell from $173.55 to $66.98. The Groq comparison has not been run yet.
 
 - Live demo: TBD after deployment
-- Fine-tuned adapter on Hugging Face: TBD after training run
+- [Fine-tuned adapter on Hugging Face](https://huggingface.co/Prats2425/price-estimator-lora)
 - [Training notebook in Colab](https://colab.research.google.com/github/prat2411/LLM-FineTuning-Groq/blob/main/notebooks/colab_train.ipynb)
 
 <!-- Screenshot: save it as docs/demo.png, then replace this line with ![Demo](docs/demo.png) -->
@@ -25,10 +26,19 @@ The Groq model also gets a short instruction to reply with only a number.
 <!-- RESULTS START -->
 | Model | MAE | Median error | Within 20% | Test items | Skipped | Date |
 |---|---|---|---|---|---|---|
-| Base model | TBD after training run | | | | | |
-| Fine-tuned (QLoRA) | TBD after training run | | | | | |
-| Groq baseline | TBD after training run | | | | | |
+| Base model: `Qwen/Qwen2.5-1.5B` | $173.55 | $62.31 | 13.0% | 200 | 0 | 2026-12-21 |
+| Fine-tuned (QLoRA): `Qwen/Qwen2.5-1.5B` | $66.98 | $34.73 | 20.5% | 200 | 0 | 2026-12-21 |
+| Groq baseline | TBD (not run yet) | | | | | |
 <!-- RESULTS END -->
+
+**What this shows**
+
+- Fine-tuning helped a lot: the average error fell by about 61%, and the median error from $62.31 to $34.73.
+- It is still a rough guesser. Only about 1 in 5 predictions is within 20% of the true price.
+- It plays safe. It never guessed above $500, so it is far too low on the most expensive products.
+- Only 4.4 million LoRA parameters were trained, 0.28% of the model.
+
+**How to read the table**
 
 - **MAE**: the average error in dollars. Lower is better.
 - **Within 20%**: how many predictions are at most 20% away from the true price.
