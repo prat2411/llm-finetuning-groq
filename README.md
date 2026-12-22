@@ -12,11 +12,11 @@ LLM engineering course), and the source data is his public dataset.
 **Result:** after about 15 minutes of training on a free T4 GPU, the average error on 200 unseen products
 fell from $173.55 to $66.98. The Groq comparison has not been run yet.
 
-- Live demo: TBD after deployment
+- **[Live demo](https://llm-finetuning-groq.streamlit.app/)**
 - [Fine-tuned adapter on Hugging Face](https://huggingface.co/Prats2425/price-estimator-lora)
 - [Training notebook in Colab](https://colab.research.google.com/github/prat2411/LLM-FineTuning-Groq/blob/main/notebooks/colab_train.ipynb)
 
-<!-- Screenshot: save it as docs/demo.png, then replace this line with ![Demo](docs/demo.png) -->
+[![The live demo, showing the average error of each model](docs/demo.png)](https://llm-finetuning-groq.streamlit.app/)
 
 ## Results
 
