@@ -1,5 +1,3 @@
-"""Demo app. It reads saved results and calls Groq; it never loads the fine-tuned model."""
-
 import os
 from html import escape
 
@@ -36,18 +34,15 @@ EXAMPLES = {
 
 
 def get_secret(name: str) -> str:
-    """Read a key from .env (laptop) or from Streamlit secrets (cloud)."""
     if os.getenv(name):
         return os.environ[name]
     try:
         return st.secrets.get(name, "")
-    except FileNotFoundError:  # no secrets.toml on the laptop, which is fine
+    except FileNotFoundError:
         return ""
 
 
 def price_label(title: str, price: str, note: str):
-    """Draw the answer as a yellow shelf label."""
-    # escape() keeps text typed by a visitor from being read as HTML.
     st.html(
         f"""
         <div style="background:#ffd21f; color:#1c1b19; border-radius:6px; padding:20px 24px;
@@ -64,7 +59,6 @@ def price_label(title: str, price: str, note: str):
 
 
 def show_results(all_results: dict, log: dict | None):
-    # Keep only finished runs, i.e. files that exist and contain an error number.
     metrics = {
         label: r["metrics"]
         for label, r in all_results.items()
@@ -79,7 +73,6 @@ def show_results(all_results: dict, log: dict | None):
         delta = None
         if label != "Base model" and "Base model" in metrics:
             delta = f"{metrics[label]['mae'] - metrics['Base model']['mae']:+.2f} vs base model"
-        # "inverse": a lower error is better, so a negative change is green.
         column.metric(
             label,
             f"${metrics[label]['mae']:.2f}",
@@ -121,7 +114,6 @@ def show_results(all_results: dict, log: dict | None):
         return
     st.subheader("Training loss")
     history = pd.DataFrame(log["history"]).set_index("step")
-    # Training and validation loss are logged in separate rows, so merge them by step.
     losses = history[["loss", "eval_loss"]].groupby("step").first()
     losses.columns = ["Training loss", "Validation loss"]
     st.line_chart(
@@ -130,7 +122,6 @@ def show_results(all_results: dict, log: dict | None):
 
 
 def fill_example():
-    """Copy the chosen example into the two input fields."""
     if st.session_state.example:
         st.session_state.title, st.session_state.description = EXAMPLES[st.session_state.example]
 
@@ -154,7 +145,6 @@ def show_try_it():
 
 
 def estimate_price(title: str, description: str) -> str | None:
-    """Return a price like "$45.00", or show a message and return None."""
     if not title.strip():
         st.warning("Please enter a product title.")
         return None
@@ -167,7 +157,7 @@ def estimate_price(title: str, description: str) -> str | None:
         with st.spinner("Asking the Groq model..."):
             client = Groq(api_key=api_key, max_retries=0)
             answer = ask_groq(client, config.GROQ_MODEL, build_prompt(title, description))
-    except APIError:  # wrong key, no connection, server error...
+    except APIError:
         st.error("The Groq request failed. Please try again later.")
         return None
 
@@ -189,7 +179,6 @@ def show_examples(all_results: dict):
     table = pd.DataFrame(
         {"Product": [p["title"] for p in first], "True price": [p["true_price"] for p in first]}
     )
-    # All result files list the same test items in the same order.
     for label, predictions in available.items():
         table[label] = [p["prediction"] for p in predictions[:10]]
     st.caption("The first 10 test products. An empty cell means the model gave no usable answer.")

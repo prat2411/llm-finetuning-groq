@@ -1,12 +1,3 @@
-"""Run a Groq model on the same test items. Needs no GPU, only GROQ_API_KEY.
-
-Run from the project root:  python -m eval.groq_baseline
-
-Groq lists 100 requests per day for this model, and we have 200 items. So the
-script saves after every answer. When the daily limit is reached, run it again
-the next day: it continues where it stopped.
-"""
-
 import json
 import time
 
@@ -17,12 +8,11 @@ from pricer.groq_price import ask_groq
 from pricer.parsing import parse_price
 from pricer.results import load_json, save_results
 
-SECONDS_BETWEEN_CALLS = 6.5  # the listed limit is 10 requests per minute
-STOP_AFTER = 3  # this many rate-limited items in a row = the daily limit is used up
+SECONDS_BETWEEN_CALLS = 6.5
+STOP_AFTER = 3
 
 
 def start_predictions(items: list[dict], old_results: dict | None) -> list[dict]:
-    """One entry per test item; answers from an earlier run are kept."""
     predictions = [
         {"title": i["title"], "true_price": i["price"], "prediction": None, "raw_answer": None}
         for i in items
@@ -35,11 +25,10 @@ def start_predictions(items: list[dict], old_results: dict | None) -> list[dict]
 
 
 def run_baseline(client, items: list[dict], predictions: list[dict], save) -> None:
-    """Fill in the missing predictions and call save() after each answer."""
     limited_in_a_row = 0
     for item, prediction in zip(items, predictions):
         if prediction["raw_answer"] is not None:
-            continue  # already answered in an earlier run
+            continue
 
         answer = ask_groq(client, config.GROQ_MODEL, item["prompt"])
         if answer is None:

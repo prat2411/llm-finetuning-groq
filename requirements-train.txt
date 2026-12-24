@@ -1,5 +1,3 @@
-# GPU stack: installed ONLY inside Google Colab by the notebook.
-# torch is not listed because Colab already ships a version that matches its GPU driver.
 transformers==5.27.1
 trl==1.20.0
 peft==0.22.0

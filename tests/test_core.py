@@ -1,5 +1,3 @@
-"""Tests for the prompt, the price parser, the metrics and the data cleaning."""
-
 import pytest
 
 from data.prepare_data import clean_description, is_usable, select_examples
@@ -48,7 +46,7 @@ def test_metrics_with_a_skipped_item():
     assert metrics == {
         "n_items": 4,
         "n_skipped": 1,
-        "mae": 13.33,  # (10 + 30 + 0) / 3
+        "mae": 13.33,
         "median_abs_error": 10,
         "pct_within_20": 66.7,
     }
@@ -85,5 +83,5 @@ def test_the_same_product_is_never_used_twice():
     train_split = select_examples([row], 5, seen)
     assert len(test_split) == 1
     assert train_split == []
-    assert test_split[0]["completion"] == "20"  # whole dollars for training
-    assert test_split[0]["price"] == 19.99  # exact price for the metrics
+    assert test_split[0]["completion"] == "20"
+    assert test_split[0]["price"] == 19.99

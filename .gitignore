@@ -1,31 +1,24 @@
-# Secrets
 .env
 .env.local
 .streamlit/secrets.toml
 
-# Python
 __pycache__/
 *.pyc
 .pytest_cache/
 .venv/
 venv/
 
-# Models and training output (the adapter lives on the Hugging Face Hub)
 models/
 outputs/
 wandb/
 
-# results/*.json and data/test_items.json ARE committed: they are the evidence.
 results/.cache/
 
-# Notebooks
 .ipynb_checkpoints/
 
-# Editor and OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
-# Download from Colab (its content is committed in results/ and data/)
 results.zip

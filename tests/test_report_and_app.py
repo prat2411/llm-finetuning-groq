@@ -1,5 +1,3 @@
-"""Tests for the generated model card and the Streamlit app, with and without results."""
-
 import json
 
 import pytest
@@ -14,7 +12,6 @@ APP = str(config.ROOT / "streamlit_app.py")
 
 @pytest.fixture
 def fake_results(tmp_path):
-    """Made-up results in a temporary folder. They never touch the real results/."""
     predictions = [
         {"title": "Lamp", "true_price": 20.0, "prediction": 25.0, "raw_answer": "25"},
         {"title": "Desk", "true_price": 90.0, "prediction": None, "raw_answer": "no idea"},
@@ -87,4 +84,4 @@ def test_example_product_gets_a_price_label(tmp_path, monkeypatch):
     assert not app.exception
     label = app.get("html")[0].proto.body
     assert "$45.00" in label
-    assert "&lt;b&gt;Lamp" in label  # typed HTML is shown as text
+    assert "&lt;b&gt;Lamp" in label

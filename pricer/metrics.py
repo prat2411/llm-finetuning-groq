@@ -1,14 +1,7 @@
-"""Simple evaluation metrics in plain Python."""
-
 from statistics import mean, median
 
 
 def compute_metrics(true_prices: list[float], predictions: list[float | None]) -> dict:
-    """Compare predictions with true prices.
-
-    A prediction of None means "no usable answer". Those items are left out of
-    the error numbers but counted in n_skipped, so nothing is hidden.
-    """
     if len(true_prices) != len(predictions):
         raise ValueError("true_prices and predictions must have the same length")
 
@@ -26,7 +19,7 @@ def compute_metrics(true_prices: list[float], predictions: list[float | None]) -
     errors = [abs(p - t) for t, p in pairs]
     close = [abs(p - t) <= 0.20 * t for t, p in pairs]
 
-    result["mae"] = round(mean(errors), 2)  # average error in dollars
-    result["median_abs_error"] = round(median(errors), 2)  # not pulled up by a few huge misses
+    result["mae"] = round(mean(errors), 2)
+    result["median_abs_error"] = round(median(errors), 2)
     result["pct_within_20"] = round(100 * sum(close) / len(close), 1)
     return result

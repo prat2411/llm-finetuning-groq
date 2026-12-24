@@ -1,12 +1,3 @@
-"""Write MODEL_CARD.md and the README results table from results/*.json.
-
-No number is typed by hand. A run that has not happened yet shows "TBD".
-
-Run from the project root:  python -m eval.model_card
-Upload to the Hub as well:  python -m eval.model_card --upload
-(the upload needs: pip install huggingface-hub)
-"""
-
 import argparse
 
 import config
@@ -17,7 +8,6 @@ START, END = "<!-- RESULTS START -->", "<!-- RESULTS END -->"
 
 
 def results_table(results_dir) -> str:
-    """Markdown table comparing the three models."""
     lines = [
         "| Model | MAE | Median error | Within 20% | Test items | Skipped | Date |",
         "|---|---|---|---|---|---|---|",
@@ -101,7 +91,6 @@ better). Skipped items had no usable answer and are not part of the error number
 
 
 def update_readme(readme: str, table: str) -> str:
-    """Replace the text between the two markers."""
     before, rest = readme.split(START)
     _, after = rest.split(END)
     return f"{before}{START}\n{table}\n{END}{after}"

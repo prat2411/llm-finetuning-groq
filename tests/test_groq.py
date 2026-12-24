@@ -1,5 +1,3 @@
-"""Tests for the Groq code with a fake client: no network and no API key."""
-
 from types import SimpleNamespace
 
 import httpx
@@ -22,8 +20,6 @@ def rate_limit_error(retry_after):
 
 
 class FakeClient:
-    """Gives back the prepared answers one by one; an exception is raised."""
-
     def __init__(self, answers):
         self.answers = list(answers)
         self.calls = 0
@@ -39,7 +35,6 @@ class FakeClient:
 
 @pytest.fixture(autouse=True)
 def waits(monkeypatch):
-    """Record the waiting times instead of really sleeping."""
     seconds = []
     monkeypatch.setattr(groq_price.time, "sleep", seconds.append)
     return seconds
@@ -72,7 +67,7 @@ def test_baseline_stops_at_the_limit_and_continues_later():
 
     old_results = {"model_id": config.GROQ_MODEL, "predictions": predictions}
     predictions = start_predictions(ITEMS, old_results)
-    second_day = FakeClient(["7", "8", "9"])  # "no idea" was an answer, so it is not asked again
+    second_day = FakeClient(["7", "8", "9"])
     run_baseline(second_day, ITEMS, predictions, save=lambda: None)
     assert [p["prediction"] for p in predictions] == [12.0, None, 7.0, 8.0, 9.0]
 

@@ -1,8 +1,3 @@
-"""Build the train / validation / test splits and push them to the Hugging Face Hub.
-
-Run from the project root:  python -m data.prepare_data
-"""
-
 import argparse
 from statistics import median
 
@@ -11,21 +6,15 @@ from pricer.prompts import build_prompt
 
 
 def clean_description(summary: str) -> str:
-    """Drop the summary's own 'Title:' line (we have the real title) and join the rest."""
     lines = [line.strip() for line in summary.splitlines()]
     return " ".join(line for line in lines if line and not line.startswith("Title:"))
 
 
 def is_usable(title: str, description: str, price: float | None) -> bool:
-    """Keep only rows the model can really learn from."""
-    # $1-$999: a missing or zero price is a data error, and a handful of very
-    # expensive items would dominate the average error.
     if price is None or not config.MIN_PRICE <= price <= config.MAX_PRICE:
         return False
-    # Very short text says too little about the product.
     if len(title) < 5 or len(description) < 50:
         return False
-    # A dollar sign in the text may give the answer away.
     return "$" not in title + description
 
 
@@ -34,15 +23,12 @@ def make_example(title: str, description: str, price: float) -> dict:
         "title": title,
         "description": description,
         "prompt": build_prompt(title, description),
-        # Trained on whole dollars: cents (.99, .95) are mostly noise.
-        # The exact price is kept and used for the metrics.
         "completion": str(round(price)),
         "price": price,
     }
 
 
 def select_examples(rows, n: int, seen_titles: set[str]) -> list[dict]:
-    """Take the first n usable rows whose title was not used before."""
     examples = []
     for row in rows:
         title = (row["title"] or "").strip()
@@ -62,20 +48,18 @@ def main():
     parser.add_argument("--force", action="store_true", help="rebuild it even if it already exists")
     args = parser.parse_args()
 
-    # Imported here so the tests can use the functions above without these packages.
     from datasets import Dataset, DatasetDict, load_dataset
     from huggingface_hub import HfApi
 
     config.require_env("HF_USER")
     token = config.require_env("HF_TOKEN")
 
-    # The test split must stay frozen, so never rebuild it by accident.
     if HfApi(token=token).repo_exists(config.DATASET_REPO, repo_type="dataset") and not args.force:
         print(f"{config.DATASET_REPO} already exists, nothing to do.")
         return
 
     source = load_dataset(config.SOURCE_DATASET)
-    seen_titles = set()  # shared, so no test product can also appear in training
+    seen_titles = set()
     splits = {}
     for name, n in [
         ("test", config.N_TEST),
